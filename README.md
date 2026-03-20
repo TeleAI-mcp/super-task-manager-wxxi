@@ -1,2 +1,3 @@
-# super-task-manager-wxxi
-Automated issue comment bot repository
+# Super Task Manager Wxxi
+
+Automated issue comment bot repository.
